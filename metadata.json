@@ -1,0 +1,19 @@
+{
+  "name": " ReelSaver",
+  "description": "A clean and minimal web-based application to simulate downloading Instagram Reels with progress tracking and safety disclaimers.",
+  "display": "standalone",
+  "orientation": "portrait",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "share_target": {
+    "action": "/",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  }
+}
